@@ -7,6 +7,22 @@
  */
 
 
+How to run the application
+please follow the step to run application
+
+for run client
+step1: git clone https://github.com/Aadipatle/Smart-Task-Manager.git
+step2: cd Smart-Task-Manager
+step3: cd STM-Client
+step4: npm install
+step5: npm run dev
+
+for run server
+step3: cd STM-Server
+step4: npm install
+step5: node index.js
+
+
 
 
 STM-FrontEnd/ important files 
